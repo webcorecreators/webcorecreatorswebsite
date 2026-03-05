@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <rect width="1600" height="900" fill="#05080E"/>
+  <circle cx="280" cy="260" r="220" fill="#68F4C7" fill-opacity=".16"/>
+  <circle cx="1260" cy="620" r="260" fill="#00C5FF" fill-opacity=".14"/>
+  <rect x="220" y="140" width="1160" height="620" rx="30" fill="#0D1623" stroke="#1F3249"/>
+  <rect x="280" y="220" width="520" height="36" rx="8" fill="#1A2C40"/>
+  <rect x="280" y="276" width="760" height="18" rx="6" fill="#223850"/>
+  <rect x="280" y="312" width="690" height="18" rx="6" fill="#223850"/>
+  <rect x="280" y="348" width="630" height="18" rx="6" fill="#223850"/>
+  <rect x="280" y="430" width="480" height="220" rx="18" fill="#122236"/>
+  <rect x="790" y="430" width="530" height="220" rx="18" fill="#14273D"/>
+  <text x="320" y="250" fill="#67F4C8" font-size="28" font-family="monospace">&lt;section class="hero"&gt;</text>
+  <text x="320" y="470" fill="#3DD1FF" font-size="24" font-family="monospace">const build = () =&gt; results;</text>
+</svg>

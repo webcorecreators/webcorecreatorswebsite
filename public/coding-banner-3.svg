@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <rect width="1600" height="900" fill="#04080E"/>
+  <circle cx="250" cy="700" r="220" fill="#67F4C8" fill-opacity=".12"/>
+  <circle cx="1330" cy="240" r="250" fill="#00C5FF" fill-opacity=".13"/>
+  <rect x="200" y="140" width="1200" height="620" rx="30" fill="#0D1622" stroke="#1F3248"/>
+  <rect x="280" y="220" width="1040" height="130" rx="16" fill="#122235"/>
+  <rect x="280" y="390" width="320" height="280" rx="16" fill="#122235"/>
+  <rect x="630" y="390" width="320" height="280" rx="16" fill="#14283E"/>
+  <rect x="980" y="390" width="340" height="280" rx="16" fill="#152A42"/>
+  <text x="320" y="280" fill="#67F4C8" font-size="28" font-family="monospace">function optimizeSite() {</text>
+  <text x="320" y="320" fill="#3DD1FF" font-size="24" font-family="monospace">  return speed + ux + seo;</text>
+  <text x="320" y="360" fill="#67F4C8" font-size="28" font-family="monospace">}</text>
+</svg>
