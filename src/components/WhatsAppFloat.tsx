@@ -1,9 +1,14 @@
 import { MessageCircle } from "lucide-react";
 
+const WHATSAPP_PHONE = "919146290025";
+const WHATSAPP_DEFAULT_MESSAGE = "Hi Webcore Creators, I want to discuss a project.";
+
 const WhatsAppFloat = () => {
+  const whatsappUrl = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(WHATSAPP_DEFAULT_MESSAGE)}`;
+
   return (
     <a
-      href="https://wa.me/?text=Hi%20Webcore%20Creators%2C%20I%20want%20to%20discuss%20a%20project."
+      href={whatsappUrl}
       target="_blank"
       rel="noreferrer"
       aria-label="Chat on WhatsApp"

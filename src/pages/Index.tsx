@@ -2,7 +2,7 @@ import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import Footer from "@/components/Footer";
-import homepageVideo from "@/assets/homepagevideo.png";
+import homeImg from "@/assets/home img .png";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 
@@ -61,7 +61,7 @@ const Index = () => {
             <div className="gradient-border rounded-2xl p-3 sm:p-4 bg-card/70">
               <div className="relative overflow-hidden rounded-xl">
                 <img
-                  src={homepageVideo}
+                  src={homeImg}
                   alt="Modern web design showcase"
                   className="w-full h-[260px] sm:h-[340px] md:h-[420px] object-cover"
                 />

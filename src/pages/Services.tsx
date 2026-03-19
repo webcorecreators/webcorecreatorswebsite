@@ -1,7 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import PageBreadcrumb from "@/components/PageBreadcrumb";
-import StackedShowcase from "@/components/StackedShowcase";
+import servicePageImg from "@/assets/service page .png";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, Code2, Gauge, Palette, Search, ShoppingCart } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -91,7 +91,16 @@ const Services = () => {
         <section className="pb-14 md:pb-16">
           <div className="container mx-auto px-4">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-              <StackedShowcase images={["/premium-4.svg", "/premium-2.svg", "/premium-1.svg"]} />
+              <div className="gradient-border rounded-2xl p-3 sm:p-4 bg-card/70">
+                <div className="relative overflow-hidden rounded-xl">
+                  <img
+                    src={servicePageImg}
+                    alt="Service design showcase"
+                    className="w-full h-[260px] sm:h-[340px] md:h-[420px] object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-background/55 via-transparent to-transparent" />
+                </div>
+              </div>
               <div>
                 <h2 className="text-3xl md:text-4xl font-bold mb-4">
                   Service Design With <span className="gradient-text">Premium Execution</span>
